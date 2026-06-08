@@ -1,24 +1,23 @@
-🖥️ Interactive Web Elements
+📝 Interactive Web Elements – TaskFlow Pro
 
 🚀 Live Demo Output
 https://nabihaz2606.github.io/decodelabs_task3/
 
+
 ## 📸 Project Output
 
-![project output](output-screenshoot.png)
+![project output](output_screenshoot.png)
+
+
 
 📌 Project Description
 
-Interactive Web Elements is a frontend web application developed using HTML, CSS, and JavaScript that demonstrates how websites can respond dynamically to user actions. The project focuses on creating an engaging user experience through interactive components such as buttons, toggles, counters, task management, and real-time content updates.
+TaskFlow Pro is a modern and interactive task management web application developed as part of Project 3: Interactive Web Elements. The project demonstrates how JavaScript can be used to create dynamic web pages that respond instantly to user actions without requiring page refreshes.
 
-The application follows the fundamental concept of Input → Process → Output (IPO) where user interactions are captured, processed through JavaScript logic, and reflected instantly on the webpage through DOM manipulation.
+The application allows users to organize their daily activities through task creation, completion tracking, searching, filtering, and real-time statistics updates. It combines functionality with a clean and visually appealing interface featuring an abstract gradient background, modern dashboard design, and dark mode support.
 
-This project was developed as part of Frontend Development Project 3: Interactive Web Elements and showcases the practical implementation of JavaScript event handling and dynamic user interfaces.
-
-
-
+The project focuses on core frontend development concepts such as DOM Manipulation, Event Handling, State Management, Dynamic Content Updates, and Interactive User Experience.
 The application provides a modern dashboard-style interface where users can:
-
 Add and manage tasks dynamically
 View task statistics in real-time
 Search and filter tasks
@@ -27,10 +26,11 @@ Delete individual tasks
 Clear all tasks
 Switch between Light and Dark Mode
 Experience smooth and responsive UI interactions
-
 The interface is designed with a modern abstract background and clean layout to provide a professional user experience.
 
+
 ✨ Features
+
 🎯 Interactive User Interface
 Responsive design
 Modern dashboard layout
@@ -58,8 +58,10 @@ Enhanced user experience
 Dynamic DOM manipulation
 Instant content updates without page refresh
 
+
+
 🛠️ Technologies Used
-Frontend Technologies
+
 HTML5
 CSS3
 JavaScript (ES6)
@@ -83,8 +85,8 @@ Animations & Transitions
 
 
 🎓 Learning Outcomes
-This project demonstrates:
 
+This project demonstrates:
 Understanding of JavaScript Basics
 DOM Manipulation Techniques
 Event Handling
@@ -93,9 +95,11 @@ State Management
 Responsive Web Design
 Interactive Web Development Principles
 
-📱 Responsive Design
-The application is optimized for:
 
+
+📱 Responsive Design
+
+The application is optimized for:
 Desktop Computers
 Laptops
 Tablets
