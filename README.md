@@ -1,4 +1,4 @@
-📝 Interactive Web Elements – TaskFlow Pro
+📝 INTERACTIVE WEB ELEMENTS – TASKFLOW PRO
 
 🚀 Live Demo Output
 https://nabihaz2606.github.io/decodelabs_task3/
@@ -7,6 +7,7 @@ https://nabihaz2606.github.io/decodelabs_task3/
 ## 📸 Project Output
 
 ![project output](output_screenshoot.png)
+![project output](output_screenshoot1.png)
 
 
 
