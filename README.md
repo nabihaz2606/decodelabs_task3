@@ -1,6 +1,6 @@
-📝 INTERACTIVE WEB ELEMENTS – TASKFLOW PRO
+###  📝 INTERACTIVE WEB ELEMENTS – TASKFLOW PRO
 
-🚀 Live Demo Output
+## 🚀 Live Demo Output
 https://nabihaz2606.github.io/decodelabs_task3/
 
 
@@ -11,7 +11,7 @@ https://nabihaz2606.github.io/decodelabs_task3/
 
 
 
-📌 Project Description
+### 📌 Project Description
 
 TaskFlow Pro is a modern and interactive task management web application developed as part of Project 3: Interactive Web Elements. The project demonstrates how JavaScript can be used to create dynamic web pages that respond instantly to user actions without requiring page refreshes.
 
@@ -30,7 +30,7 @@ Experience smooth and responsive UI interactions
 The interface is designed with a modern abstract background and clean layout to provide a professional user experience.
 
 
-✨ Features
+### ✨ Features
 
 🎯 Interactive User Interface
 Responsive design
@@ -61,7 +61,7 @@ Instant content updates without page refresh
 
 
 
-🛠️ Technologies Used
+### 🛠️ Technologies Used
 
 HTML5
 CSS3
@@ -85,7 +85,7 @@ Gradient Backgrounds
 Animations & Transitions
 
 
-🎓 Learning Outcomes
+### 🎓 Learning Outcomes
 
 This project demonstrates:
 Understanding of JavaScript Basics
@@ -98,7 +98,7 @@ Interactive Web Development Principles
 
 
 
-📱 Responsive Design
+### 📱 Responsive Design
 
 The application is optimized for:
 Desktop Computers
@@ -108,10 +108,10 @@ Mobile Devices
 
 
 
-👨‍💻 Author
-
-Nabiha Frontend Development Intern DecodeLabs
-
-🌟 Conclusion
+### 🌟 Conclusion
 
 Interactive Web Elements is a practical frontend project that demonstrates how JavaScript can transform static webpages into dynamic and engaging applications. Through event handling, DOM manipulation, state management, and responsive design, this project provides a strong foundation for building modern interactive web applications.
+
+### 👨‍💻 Author
+
+Nabiha Frontend Development Intern DecodeLabs
